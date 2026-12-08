@@ -147,6 +147,15 @@ A modern Java GIS platform that bridges expensive commercial GIS and complex ope
 **Domains:** satellite imagery (Sentinel-1/2) · drone LiDAR · EEG signal processing · graph neural networks ·
 agent-based simulation · speech AI · digital forensics
 
+## 🐍 Contributions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dupahar/Dupahar/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Dupahar/Dupahar/output/snake-light.svg" alt="Contribution graph being eaten by a snake" width="100%"/>
+</picture>
+</div>
+
 <div align="center">
 <br/>
 <sub>☀️ <i>Dupahar</i>: midday, when the light is clearest.</sub>
