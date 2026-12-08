@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#11284a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE29A"/>
+      <stop offset="0.55" stop-color="#FFB547"/>
+      <stop offset="1" stop-color="#FF8A3D"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB547" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#FFB547" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#2dd4bf" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity=".9"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+
+    <!-- topographic contours (geospatial) -->
+    <g fill="none" stroke="#5b8bd6" stroke-opacity=".16" stroke-width="1.4">
+      <path d="M720 340 C760 250 860 230 930 250 S1080 300 1130 240 S1210 170 1240 190"/>
+      <path d="M700 340 C745 230 860 205 940 225 S1080 270 1125 210 S1205 140 1240 155"/>
+      <path d="M690 340 C730 210 860 180 950 200 S1080 240 1120 180 S1200 110 1240 120"/>
+      <path d="M760 340 C790 280 870 262 925 276 S1070 326 1140 280 S1215 220 1240 228"/>
+      <path d="M680 300 C710 190 850 150 955 172 S1075 205 1110 150 S1190 80 1240 82"/>
+    </g>
+
+    <!-- Dupahar: the midday sun -->
+    <circle cx="1045" cy="108" r="120" fill="url(#glow)"/>
+    <circle cx="1045" cy="108" r="46" fill="url(#sun)"/>
+
+    <!-- satellite orbit -->
+    <ellipse cx="1045" cy="108" rx="150" ry="44" transform="rotate(-14 1045 108)" fill="none" stroke="#c9d6e6" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="5 6"/>
+    <g transform="translate(905 132) rotate(-14)">
+      <rect x="-5" y="-4" width="10" height="8" rx="1.5" fill="#e6edf6"/>
+      <rect x="-19" y="-3" width="12" height="6" fill="#5b8bd6"/>
+      <rect x="7" y="-3" width="12" height="6" fill="#5b8bd6"/>
+    </g>
+
+    <!-- EEG pulse -->
+    <path d="M740 292 h70 l8 -5 l8 5 h40 l7 -16 l9 32 l9 -42 l9 50 l9 -30 l8 14 h46 l8 -5 l8 5 h60 l8 -4 l8 4 h120"
+          fill="none" stroke="url(#pulse)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- text -->
+    <text x="64" y="84" font-size="15" font-weight="700" fill="#FFB547" letter-spacing="4">HI, I'M</text>
+    <text x="60" y="152" font-size="70" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Adil Mahajan</text>
+    <text x="64" y="198" font-size="21" fill="#c9d6e6">I build AI for the real world: floods mapped from space,</text>
+    <text x="64" y="228" font-size="21" fill="#c9d6e6">seizures flagged in EEG, and cities run as digital twins.</text>
+
+    <g font-size="14" font-weight="700" text-anchor="middle">
+      <rect x="64" y="256" width="148" height="34" rx="17" fill="#FFB547" fill-opacity=".14" stroke="#FFB547" stroke-opacity=".7"/>
+      <text x="138" y="278" fill="#FFD48A">Geospatial AI</text>
+      <rect x="224" y="256" width="148" height="34" rx="17" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".7"/>
+      <text x="298" y="278" fill="#8ff0e1">Health AI</text>
+      <rect x="384" y="256" width="148" height="34" rx="17" fill="#5b8bd6" fill-opacity=".16" stroke="#7aa7ee" stroke-opacity=".8"/>
+      <text x="458" y="278" fill="#b9d2fa">Digital twins</text>
+      <rect x="544" y="256" width="148" height="34" rx="17" fill="#c084fc" fill-opacity=".12" stroke="#c084fc" stroke-opacity=".7"/>
+      <text x="618" y="278" fill="#e2c6ff">AI agents</text>
+    </g>
+  </g>
+</svg>
